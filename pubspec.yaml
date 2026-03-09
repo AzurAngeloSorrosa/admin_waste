@@ -1,0 +1,43 @@
+name: admin_waste
+description: A Flutter app for admin waste monitoring dashboard and login.
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI icons (compatible with Flutter 3.6)
+  cupertino_icons: ^1.0.8
+
+  # For charts (used in dashboard)
+  fl_chart: ^1.1.1
+
+  # Firebase dependencies
+  firebase_core: ^4.2.1
+  firebase_database: ^12.0.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  # 👇 Add flutter_launcher_icons here
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/hehe.jpg"
+
+flutter:
+  uses-material-design: true
+
+  # Add assets folder
+  assets:
+    - assets/

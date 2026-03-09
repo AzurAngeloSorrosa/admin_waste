@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "1009226611179",
+    "firebase_url": "https://wastesegregationsystem-76483-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "wastesegregationsystem-76483",
+    "storage_bucket": "wastesegregationsystem-76483.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1009226611179:android:9f2b5e270a41064ca701ae",
+        "android_client_info": {
+          "package_name": "com.example.admin_waste"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqvggkE_hLFhfbq6rh2burrTHDl4Sfq0k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1009226611179:android:ffabde0f299f138da701ae",
+        "android_client_info": {
+          "package_name": "com.example.dashboard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCqvggkE_hLFhfbq6rh2burrTHDl4Sfq0k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
